@@ -1,0 +1,6 @@
+# large per-student outputs, regenerate with the make_*_scaled.py scripts
+results/**/*_scaled_scores.csv
+
+# python
+__pycache__/
+*.pyc
