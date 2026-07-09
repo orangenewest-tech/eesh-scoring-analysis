@@ -1,4 +1,4 @@
-# eysh-math
+# ЭЕШ-scoring-anaysis
 
 Reverse-engineering how the EEC turns raw ЭЕШ scores (А.Оноо) into the official
 scaled scores (Х.Оноо, the 200-800 scale), using the full 2025 and 2026 public
